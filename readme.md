@@ -138,7 +138,7 @@ Early churn detection allows:
 
 ## 🛠 Tools & Technologies Used
 
-- SQL (PostgreSQL/MySQL compatible queries)
+- SQL (MySQL compatible queries)
 - Aggregations & Window Functions
 - Business Logic Modeling
 - Exploratory Data Analysis
