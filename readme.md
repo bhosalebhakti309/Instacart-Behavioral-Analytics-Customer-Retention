@@ -6,9 +6,9 @@ This project analyzes customer purchasing behavior using the **Instacart Market 
 
 The goal of this analysis is to:
 - Understand customer ordering patterns
-- Identify peak activity times
+- Identify peak activity times 
 - Analyze product demand
-- Detect potential churn risk
+- Detect customer behaviour 
 - Generate actionable business insights
 
 This project focuses on turning raw transactional data into meaningful business strategies.
@@ -25,8 +25,8 @@ This project focuses on turning raw transactional data into meaningful business 
   - Products
   - Departments
   - Aisles
-  - Order timing information
-  - Days since prior order
+  - Order_products__Prior
+  
 
 🔗 Dataset Link:  
 https://www.kaggle.com/c/instacart-market-basket-analysis
@@ -38,18 +38,9 @@ You can download the dataset directly from Kaggle using the link above.
 ---
 
 ## 🧹 Data Cleaning Steps
-
-1. Removed unnecessary columns.
-2. Checked for NULL values in `days_since_prior_order`.
-3. Handled missing values (first order has NULL prior days).
-4. Verified unique customer (`user_id`) records.
-5. Ensured correct joins between:
-   - orders
-   - order_products
-   - products
-   - aisles
-   - departments
-6. Standardized column formats for analysis.
+1. Duplicate Record Check
+2. Handling Missing Values
+3. Data Quality Validation
 
 ---
 
@@ -178,4 +169,4 @@ This analysis helps businesses:
 ## 👤 Author
 
 Bhakti Bhosale  
-Aspiring Data Analyst | SQL Enthusiast | Business-Focused Analyst
+Aspiring Data Analyst | SQL Enthusiast 
